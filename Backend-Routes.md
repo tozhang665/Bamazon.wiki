@@ -1,1 +1,2 @@
-Placeholder
+# HTML
+* `GET /` `StaticPagesController#root` 
