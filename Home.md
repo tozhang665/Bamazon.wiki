@@ -1,5 +1,5 @@
 Welcome to the Bamazon wiki!
-# test
+## [Backend Routes](https://github.com/tozhang665/Bamazon/wiki/Backend-Routes)
 
 
 ## test2
