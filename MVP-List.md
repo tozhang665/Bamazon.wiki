@@ -1,12 +1,4 @@
-1. Product Listings
-2. Shopping Cart
-3. Comments / Reviews
-4. Home page
-
-
-
 ## 1. Hosting on Heroku(0.5 days)
-
 ## 2. User Authorization
 * Allow the creation of users, sign in, sign out, demo user
 * Only allow cart functions if the user is logged in
