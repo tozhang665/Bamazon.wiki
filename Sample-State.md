@@ -1,7 +1,4 @@
 ```
-# WORK IN PROGRESS
-
-
 {
   entities: {
     products:{
