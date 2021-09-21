@@ -4,40 +4,33 @@
 
 {
   entities: {
-    chirps: {
-      1: {
-        id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+    products:{
+      1:{
+         id: 1,
+         title: "Glass Cup",
+         description: "A cup to drink from",
+         price: 10.99
       },
-      2: {
-        id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
-      },
-      3: {
-        id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+      2:{
+         id: 2,
+         title: "Beef Jerky",
+         desription: "Dried meat that lasts a long time!",
+         price: 20.99
       }
     },
     users: {
       11: {
         id: 11,
-        username: "blue_macaw",       
-      },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+        username: "superman@gmail.com",       
       }
     },
-    likes: {
-        1: {
-           id: 1, 
-           userId: 2,
-           chirpId: 1
-        }
+    cart_items:{
+         1:{
+         id: 1,
+         title: "Glass Cup",
+         description: "A cup to drink from",
+         price: 10.99
+      }
     }
   },
   ui: {
@@ -47,6 +40,6 @@
   errors: {
     login: ["Incorrect username/password combination"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 11 }
 }
 ```
