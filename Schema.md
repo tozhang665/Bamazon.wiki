@@ -40,28 +40,5 @@
 * index on user_id
 * index on product_id
 
-## Cart
 
-| column Name        	| data type 	| details                        	|
-|--------------------	|-----------	|--------------------------------	|
-| id                 	| integer   	| not null, primary key          	|
-| user_id            	| integer   	| not null, indexed, foreign key 	|
-| created_at         	| datetime  	| not null                       	|
-| updated_at         	| datetime  	| not null                       	|
-
-* index on user_id
-
-## product_in_cart
-
-| column Name 	| data type 	| details                        	|
-|-------------	|-----------	|--------------------------------	|
-| id          	| integer   	| not null, primary key          	|
-| product_id  	| integer   	| not null, indexed, foreign key 	|
-| cart_id     	| integer   	| not null, indexed, foreign key 	|
-| amount      	| integer   	| not null                       	|
-| created_at  	| datetime  	| not null                       	|
-| updated_at  	| datetime  	| not null                       	|
-
-* index on product_id
-* index on cart_id
 
